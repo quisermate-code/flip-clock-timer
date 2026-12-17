@@ -1,0 +1,21 @@
+[package]
+name = "flip-timer"
+version = "0.3.0"
+edition = "2021"
+description = "Minimal fullscreen flip clock countdown timer and stopwatch for Windows, with a 3D split-flap animation"
+repository = "https://github.com/quisermate-code/flip-clock-timer"
+license = "MIT"
+keywords = ["timer", "stopwatch", "flip-clock", "countdown", "egui"]
+categories = ["date-and-time", "gui"]
+
+[dependencies]
+eframe = { version = "0.29", default-features = false, features = ["glow", "default_fonts"] }
+
+[target.'cfg(windows)'.dependencies]
+raw-window-handle = "0.6"
+
+[profile.release]
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true
