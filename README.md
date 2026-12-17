@@ -5,8 +5,8 @@
 <h1 align="center">Flip Clock Timer &amp; Stopwatch</h1>
 
 <p align="center">
-  A minimal <b>fullscreen flip clock countdown timer and stopwatch</b> for Windows.<br>
-  Split-flap cards with a real 3D flip animation, big robotic digits, and nothing else on screen.
+  A minimal <b>fullscreen flip clock countdown timer and stopwatch</b> for Windows that actually looks good.<br>
+  Smooth 3D flip animation, big robotic digits, and nothing else on your screen.
 </p>
 
 <p align="center">
@@ -16,13 +16,12 @@
 ## Features
 
 - **Countdown timer** up to 99:59:59, with one-click presets for 25 minutes (Pomodoro), 1 hour and 2 hours
-- **Stopwatch** mode (press `M`)
-- **Flip clock animation**: split-flap cards that fold in 3D with shading and shadows
-- **Distraction-free fullscreen**: buttons, labels and the mouse cursor fade away after 1.5 seconds, leaving only the timer. Move the mouse to bring them back.
-- **Accurate**: counts real elapsed time, so it stays exact even when the window is minimized or the PC is busy
-- **Light on your PC**: only redraws when a digit flips, a ~3.5 MB single `.exe`, no installer, no internet, no tracking
-- **Instant fullscreen switching and instant quit**, even on laptops with two GPUs
-- Works great as a **desk clock, presentation timer, exam timer, study timer, workout timer or streaming overlay**
+- **Stopwatch** too: just press `M` to switch
+- **Real flip clock animation**: the cards fold down in 3D with shading and shadows, like an old split-flap clock
+- **Distraction-free fullscreen**: the buttons, labels and mouse cursor fade away after a moment, so it's just you and the timer. Move the mouse and they come back.
+- **Always accurate**: it keeps exact time even when minimized or when your PC is busy
+- **Super light**: one small ~3.5 MB `.exe`. No installer, no internet, no tracking, and it barely uses your CPU.
+- Perfect as a **desk clock, study timer, exam timer, presentation timer, workout timer or stream overlay**
 
 <p align="center">
   <img src="docs/flip.gif" alt="Split-flap flip clock animation" width="560">
